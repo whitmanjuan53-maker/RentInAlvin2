@@ -25,9 +25,9 @@ export interface PropertyAnnouncement {
 // frontend content source rather than a new table or API contract.
 export const PROPERTY_ANNOUNCEMENTS: PropertyAnnouncement[] = [
   {
-    id: 'fall-2026-move-in-offer',
-    title: "SPECIAL MOVE IN OFFER: $300 DEPOSIT + $700 OFF SECOND MONTH'S RENT",
-    message: 'Ask our leasing team for eligibility, offer details and complete lease terms.',
+    id: 'december-2026-look-and-lease-offer',
+    title: 'LOOK AND LEASE THE SAME DAY FOR DECEMBER 20 MOVE INS',
+    message: '$150 deposit or $700 off January monthly rent. Subject to terms and conditions.',
     type: 'move-in-special',
     propertySlugs: [
       'kings-haven-apartments',

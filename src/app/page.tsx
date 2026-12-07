@@ -187,10 +187,10 @@ function PromotionStrip() {
   return (
     <div style={{ padding: '20px var(--pad-x)', background: p.ink, color: p.paper, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 16, flexWrap: 'wrap', fontSize: 'var(--text-small)' }}>
       <span style={{ opacity: 0.85 }}>
-        <strong style={{ color: p.paper }}>{openHouse ? 'OPEN HOUSE THIS SATURDAY' : '$300 deposit + $700 off second month’s rent'}</strong>
+        <strong style={{ color: p.paper }}>{openHouse ? 'OPEN HOUSE THIS SATURDAY' : featured.title}</strong>
         {openHouse
           ? ` · ${[featured.dateLabel, featured.timeLabel || '11:00 AM to 3:00 PM'].filter(Boolean).join(' · ')} at ${featured.locationName || 'Royal Oaks'}`
-          : ' · Select communities'}
+          : ` · ${featured.message}`}
       </span>
       <a href="#promotions" style={{ color: p.accentLight, fontWeight: 600, textDecoration: 'none' }}>View current promotions ↓</a>
       {openHouse && featured.locationHref && (
