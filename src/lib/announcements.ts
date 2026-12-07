@@ -25,9 +25,9 @@ export interface PropertyAnnouncement {
 // frontend content source rather than a new table or API contract.
 export const PROPERTY_ANNOUNCEMENTS: PropertyAnnouncement[] = [
   {
-    id: 'december-2026-look-and-lease-offer',
-    title: 'LOOK AND LEASE THE SAME DAY FOR DECEMBER 20 MOVE INS',
-    message: '$150 deposit or $700 off January monthly rent. Subject to terms and conditions.',
+    id: 'december-2026-january-2027-look-and-lease-offer',
+    title: 'LOOK AND LEASE SPECIALS FOR DECEMBER AND JANUARY',
+    message: 'Just ask. Take a tour and apply today!',
     type: 'move-in-special',
     propertySlugs: [
       'kings-haven-apartments',
